@@ -16,7 +16,7 @@ Develop -> Test -> Prepare Release -> Deploy -> Feedback
 2. Test: Call AOI api/document + upload document | Developer & Tester |Test Result | [manual]
 3. Prepare Release: tag app version v1.0.0 Build APK |Developer | Tagged code + APK | [auto/manual]
 4. Deploy: Deploy API + Install APK | Operation & Tester | Running and test app | [manual]
-5. Feedback: Try app: report issue | Tester & Developer | Improvement Issue | [manual]
+5. Feedback: Try app: report issue | Tester & Developer | Improvement Issue | manual
 
 ### Controls
 
